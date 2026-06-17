@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, I'm Amichay 👋
 
-<!--
-**amichaykahalani/amichaykahalani** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Cybersecurity, Networking and Software Development Enthusiast.
 
-Here are some ideas to get you started:
+Accepted to the Gama Cyber Program in the Intelligence Corps.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Interests
+- Cybersecurity
+- Networking
+- Operating Systems
+- Python Development
+
+## Featured Projects
+
+### Packetra
+A network packet crafting and analysis tool built with Python and Scapy.
+
+### TerminalQuest
+A CLI RPG game built using object-oriented programming and JSON-based data structures.
+
+## Technologies
+Python • Linux • Windows • Scapy • Wireshark • Burp Suite • Networking
