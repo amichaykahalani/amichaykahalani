@@ -1,7 +1,6 @@
 # Hi, I'm Amichay 👋
 
 Cybersecurity, networking, and software development enthusiast.
-Accepted to the **Gama Cyber Program** in the Intelligence Corps.
 
 ## Interests
 
